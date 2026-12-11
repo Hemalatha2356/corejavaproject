@@ -20,7 +20,6 @@ public class SearchArray1 {
 				found=true;
 				System.out.println("element of the index  "+ i + " : " + search);
 			}
-			
 		}
 		
 		if(!found) {

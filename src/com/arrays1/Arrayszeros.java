@@ -23,8 +23,6 @@ public class Arrayszeros {
 		arr[2][1]=1;
 		arr[2][2]=0;
 		
-		
-		
 		int row=arr.length;
 		int col=arr[0].length;
 		boolean []zerorow = new boolean[row];
@@ -39,6 +37,7 @@ public class Arrayszeros {
 				}
 			}
 		}
+		
 		for(int i=0;i<arr.length;i++) {
 			for(int j=0;j<arr[i].length;j++) {
 				if(zerorow[i]||zerocol[j]) {
@@ -47,9 +46,6 @@ public class Arrayszeros {
 				System.out.print(arr[i][j] + " ");
 			}
 			System.out.println();
-			
 		}
-
 	}
-
 }
