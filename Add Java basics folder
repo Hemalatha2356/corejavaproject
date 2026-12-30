@@ -1,0 +1,15 @@
+# Java compiled files
+*.class
+
+# Eclipse IDE files
+.metadata/
+.settings/
+.classpath
+.project
+
+# Build folders
+bin/
+target/
+
+# Log files
+*.log
